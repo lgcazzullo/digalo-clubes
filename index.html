@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dígalo Clubes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Pantalla de juego -->
+  <div id="game-screen" class="screen center">
+    <button class="btn btn-correct btn-start">
+      Empezar juego
+    </button>
+    <div class="top-bar hidden">
+      <div id="timer" class="timer">1:30</div>
+      <div id="score" class="score">Acertados: 0</div>
+    </div>
+
+    <div class="player-container hidden">
+      <div id="player-name" class="player-name">CARGANDO...</div>
+    </div>
+
+    <div class="buttons hidden">
+      <button id="btn-correct" class="btn btn-correct">✓ Acertó</button>
+      <button id="btn-failed" class="btn btn-failed">✗ Falló</button>
+      <button id="btn-next" class="btn btn-next">→ Siguiente</button>
+    </div>
+  </div>
+
+  <!-- Pantalla de fin -->
+  <div id="end-screen" class="screen hidden">
+    <div class="end-content">
+      <h1 class="end-title">¡Tiempo!</h1>
+      <div class="options-wp">
+        <div class="correct-options-wp">
+          <h3>Correcto</h3>
+          <ul class="correct-options"></ul>
+        </div>
+        <div class="failed-options-wp">
+          <h3>Fallos</h3>
+          <ul class="failed-options"></ul>
+        </div>
+      </div>
+      <p id="final-score" class="final-score">Acertaste 0 jugadores</p>
+      <button id="btn-restart" class="btn btn-restart">Volver a empezar</button>
+    </div>
+  </div>
+
+  <script src="players.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
